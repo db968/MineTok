@@ -2,7 +2,6 @@
 
 **Minecraft plugin that integrates TikTok live engagement with an automated mini-game**
 
----
 
 ## Overview
 
