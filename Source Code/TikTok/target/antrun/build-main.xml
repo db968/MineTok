@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="maven-antrun-" default="main">
+  <target name="main">
+    <chmod file="D:/BUSINESS/SERVER/plugins/Tiktok-1.0.jar" perm="644" failonerror="false" />
+    <delete file="D:/BUSINESS/SERVER/plugins/Tiktok-1.0.jar" failonerror="false" />
+    <copy file="D:\BUSINESS\MC\TikTok\target/Tiktok-1.0.jar" todir="D:/BUSINESS/SERVER/plugins" overwrite="true" />
+  </target>
+</project>

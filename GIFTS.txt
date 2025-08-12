@@ -1,0 +1,62 @@
+Every 💬: Spawns 1HP Zombie with their comment
+Every Share: Spawns 3x Zombies with Iron Swords
+Every 1000 👍: Spawns a TNT Rain
+
+Rose                      - 1    💎: Spawns 3x Zombie                                                                   
+Finger Heart              - 5    💎: Spawns 3x Skeleton                                                                
+Rosa                      - 10   💎: Spawns 5x Spider                                                                   
+Friendship Necklace       - 10   💎: Spawns 5x Creeper                                                                  
+
+Perfume                   - 20   💎: - Weakness Effect for 10 seconds                                                   
+                                 💎: - Slowness Effect for 10 seconds
+
+Doughnut                  - 30   💎: - Poison Effect for 15 seconds                                           
+                                 💎: - Weakness Effect for 15 seconds 
+                                 💎: - Darkness Effect for 15 seconds 
+
+Sign language love        - 49   💎: - Slowness Effect for 10 seconds                  
+                                 💎: - Darkness Effect for 10 seconds 
+                                 💎: - Poison Effect for 10 seconds 
+                                 💎: - Weakness Effect for 10 seconds 
+                                 💎: - On Fire for 10 seconds 
+
+Butterfly                 - 88   💎: Spawns 5x Hoglin                                                                   
+Hand Heart || Hand Hearts - 100  💎: TNT Rain (20x TNT)                                                                 
+Corgi                     - 299  💎: Summons a 20x Wither Skeleton                                                          
+Forever Rosa              - 399  💎: Spawns 3x Iron Golem                                                               
+Money Gun                 - 500  💎: Spawns 2x Wither                                                     
+Swan                      - 699  💎: Spawns 8x Ravanger (80% death)                                                     
+Train                     - 899  💎: Summons a 5x Warden in front of you (99% death)                                    
+Galaxy                    - 1000 💎: Summons an Ender Dragon + 25x small ender dragons (INSTANT KILL, NO ESCAPE)        
+                          
+						  > 1000 💎 - Instant Kill & End of the Live                                                          
+
+Fluffy Penguin            - 5    💎
+Friendship Necklace       - 10   💎
+Scented Candle            - 20   💎
+Sign language love        - 49   💎
+Butterfly                 - 88   💎
+Fist bump                 - 90   💎
+Family                    - 90   💎
+Chart topper              - 90   💎
+Sending strength          - 90   💎
+Paper Crane               - 99   💎
+Super GG                  - 100  💎
+Confetti                  - 100  💎
+Night Star                - 199  💎
+Sending positivity        - 199  💎
+Dancing Hands             - 199  💎
+Puppy Love                - 199  💎
+Balloons                  - 200  💎
+Gamer 2025                - 299  💎
+Corgi                     - 299  💎
+Superpower                - 299  💎
+Boxing Gloves             - 299  💎
+Falling For You           - 299  💎
+Forever Rosa              - 399  💎
+Coral                     - 499  💎
+Manifesting               - 500  💎
+Star Map Polaris          - 500  💎
+Money Gun                 - 500  💎
+Swan                      - 699  💎
+Train                     - 899  💎

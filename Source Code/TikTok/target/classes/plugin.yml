@@ -1,0 +1,7 @@
+name: TikTok
+version: 1.0
+main: me.david.tiktok.Main
+api-version: 1.21
+commands:
+  border:
+  start:
